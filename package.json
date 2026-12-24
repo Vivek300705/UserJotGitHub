@@ -1,0 +1,9 @@
+{
+  "name": "userjot-github",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: turn planned UserJot requests into GitHub issues, and closed issues into completed requests.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js", "test": "node --test" }
+}

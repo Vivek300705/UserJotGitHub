@@ -1,0 +1,78 @@
+{
+  "id": "evt_2x8kq4m7v9c3n5b1t6w0y2z4",
+  "type": "request.status_changed",
+  "created_at": "2026-03-26T15:00:01.000Z",
+  "workspace_id": "org_001",
+  "api_version": "v1",
+  "partial": false,
+  "data": {
+    "request": {
+      "id": "req_001",
+      "identifier": "REQ-1",
+      "slug": "support-saml-single-sign-on",
+      "url": "https://feedback.example.com/feedback/p/support-saml-single-sign-on",
+      "title": "Support SAML single sign-on",
+      "body": "Enterprise teams need SAML SSO for secure rollout and centralized access control.\n\n- Okta and Entra ID first\n- SCIM can follow",
+      "status": "planned",
+      "board": {
+        "id": "brd_001",
+        "name": "Ideas",
+        "slug": "ideas",
+        "color": "indigo",
+        "type": "public"
+      },
+      "visibility": "public",
+      "author": {
+        "id": "mem_001",
+        "external_id": "maya.chen",
+        "type": "user",
+        "email": "maya@northstar.com",
+        "first_name": "Maya",
+        "last_name": "Chen",
+        "avatar_url": "https://assets.userjot.com/examples/maya-chen.png",
+        "traits": {
+          "monthlySpend": 49,
+          "plan": "starter",
+          "isTrialing": false
+        },
+        "created_at": "2026-03-24T12:00:00.000Z"
+      },
+      "tags": [
+        {
+          "id": "tag_001",
+          "name": "Enterprise"
+        }
+      ],
+      "attachments": [
+        {
+          "id": "att_001",
+          "url": "https://assets.userjot.com/examples/saml-setup.png"
+        }
+      ],
+      "created_at": "2026-03-24T12:00:00.000Z",
+      "updated_at": "2026-03-25T09:30:00.000Z",
+      "status_updated_at": "2026-03-25T09:30:00.000Z",
+      "version": 7,
+      "vote_count": 12,
+      "comment_count": 3,
+      "merged_into": null,
+      "merged_request_count": 0
+    },
+    "changes": {
+      "status": {
+        "previous": "review",
+        "current": "planned"
+      }
+    },
+    "actor": {
+      "type": "member",
+      "id": "mem_002",
+      "name": "Jonah Reed",
+      "member": {
+        "id": "mem_002",
+        "external_id": "jonah.reed",
+        "type": "admin"
+      }
+    }
+  }
+}
